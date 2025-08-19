@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+    windows.alert("Guess The Number Game You Have 5 Chances");
+    for (let i = 0; i < 5; i++) {
+        let userInput = prompt("Enter a number between 1 and 100");
+        let randomNumber = Math.floor(Math.random() * 100) + 1;
+
+        if (userInput == randomNumber) {
+            alert("You guessed it right!");
+            break;
+        } else if (userInput < randomNumber) {
+            alert("Too low! Try again.");
+        }
+        else if (userInput > randomNumber) {
+            alert("Too High! Try again.");
+        }
+
+        if (i === 4) {
+            alert("Game Over! The correct number was " + randomNumber);
+        }
+    }
+</script>
+    
+    
+</body>
+</html>
